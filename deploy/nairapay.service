@@ -1,0 +1,18 @@
+[Unit]
+Description=NairaPay Agent
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=nairapay
+WorkingDirectory=/opt/nairapay/nairapay-backend
+ExecStart=/usr/bin/node src/server.js
+Restart=always
+RestartSec=3
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/nairapay/nairapay-backend/data /opt/nairapay/nairapay-backend/backups
+
+[Install]
+WantedBy=multi-user.target

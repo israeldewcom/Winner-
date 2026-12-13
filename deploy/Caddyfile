@@ -1,0 +1,4 @@
+# Caddy obtains the HTTPS certificate automatically. Replace the domain.
+pay.example.com {
+	reverse_proxy 127.0.0.1:4000
+}
