@@ -1,0 +1,14 @@
+{
+  "name": "nairapay-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/*.test.js",
+    "backup": "node scripts/backup.js",
+    "user": "node scripts/user.js"
+  }
+}
